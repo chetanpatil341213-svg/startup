@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriConnect | Farmer Dashboard</title>
+    <meta name="description" content="AgriConnect Farmer Dashboard for crop inventory, direct orders, and AI demand forecasting.">
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <span class="logo-icon">🌱</span>
+                <h1 class="logo-text">AgriConnect</h1>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" id="nav-dashboard">
+                    <span class="nav-icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-inventory">
+                    <span class="nav-icon">🌾</span>
+                    <span>Crop Inventory</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-forecast">
+                    <span class="nav-icon">🤖</span>
+                    <span>AI Forecasts</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-market">
+                    <span class="nav-icon">📈</span>
+                    <span>Market Prices</span>
+                </a>
+                <a href="#" class="nav-item" id="nav-orders">
+                    <span class="nav-icon">📝</span>
+                    <span>Direct Orders</span>
+                    <span class="badge">3</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="weather-widget">
+                    <span class="weather-icon">☀️</span>
+                    <div class="weather-info">
+                        <span class="weather-temp">28°C</span>
+                        <span class="weather-cond">Sunny, Perfect for harvest</span>
+                    </div>
+                </div>
+                <a href="#" class="nav-item logout">
+                    <span class="nav-icon">🚪</span>
+                    <span>Log Out</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div>
+                    <h2 class="greeting">Welcome back, <span class="highlight">John</span> 👋</h2>
+                    <p class="subtitle">Here's your farm's summary for today.</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <span>🔍</span>
+                        <input type="text" placeholder="Search crops, orders...">
+                    </div>
+                    <button class="icon-btn" aria-label="Notifications" id="notification-btn">
+                        <span>🔔</span>
+                        <span class="dot"></span>
+                    </button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=John+Doe&background=0A5C36&color=fff" alt="User Avatar" class="avatar">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-grid">
+                
+                <!-- KPI Glass Cards -->
+                <div class="kpi-cards">
+                    <div class="glass-card kpi-card">
+                        <div class="kpi-icon money">💰</div>
+                        <div class="kpi-details">
+                            <p class="kpi-title">Total Revenue</p>
+                            <h3 class="kpi-value">₹2,45,500</h3>
+                            <p class="kpi-trend positive">↑ 12% vs last month</p>
+                        </div>
+                    </div>
+                    <div class="glass-card kpi-card">
+                        <div class="kpi-icon orders">📦</div>
+                        <div class="kpi-details">
+                            <p class="kpi-title">Active Orders</p>
+                            <h3 class="kpi-value">24</h3>
+                            <p class="kpi-trend">3 pending dispatch</p>
+                        </div>
+                    </div>
+                    <div class="glass-card kpi-card ai-glow">
+                        <div class="kpi-icon ai">🤖</div>
+                        <div class="kpi-details">
+                            <p class="kpi-title">AI Demand Alert</p>
+                            <h3 class="kpi-value">High</h3>
+                            <p class="kpi-trend highlight">Tomatoes +20% demand</p>
+                        </div>
+                    </div>
+                    <div class="glass-card kpi-card">
+                        <div class="kpi-icon waste">♻️</div>
+                        <div class="kpi-details">
+                            <p class="kpi-title">Wastage Reduced</p>
+                            <h3 class="kpi-value">150 kg</h3>
+                            <p class="kpi-trend positive">Saved through direct routing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Layout -->
+                <div class="dashboard-body">
+                    
+                    <!-- Left Column -->
+                    <div class="left-col">
+                        <!-- AI Forecast Chart Area -->
+                        <div class="glass-card chart-container">
+                            <div class="card-header">
+                                <h3>AI Crop Demand Forecast</h3>
+                                <button class="filter-btn">This Week ▾</button>
+                            </div>
+                            <!-- Mock chart graphic -->
+                            <div class="mock-chart">
+                                <div class="chart-bars">
+                                    <div class="bar-group" data-label="Mon"><div class="bar tomatoes" style="height: 60%"></div><div class="bar wheat" style="height: 40%"></div></div>
+                                    <div class="bar-group" data-label="Tue"><div class="bar tomatoes" style="height: 40%"></div><div class="bar wheat" style="height: 50%"></div></div>
+                                    <div class="bar-group" data-label="Wed"><div class="bar tomatoes" style="height: 80%"></div><div class="bar wheat" style="height: 45%"></div></div>
+                                    <div class="bar-group" data-label="Thu"><div class="bar tomatoes" style="height: 95%"></div><div class="bar wheat" style="height: 55%"></div></div>
+                                    <div class="bar-group" data-label="Fri"><div class="bar tomatoes" style="height: 70%"></div><div class="bar wheat" style="height: 60%"></div></div>
+                                </div>
+                                <div class="chart-legend">
+                                    <span><span class="dot tomatoes-dot"></span> Tomatoes</span>
+                                    <span><span class="dot wheat-dot"></span> Wheat</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Recent Direct Orders -->
+                        <div class="glass-card table-container">
+                            <div class="card-header">
+                                <h3>Recent Direct Orders</h3>
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                            <table class="modern-table">
+                                <thead>
+                                    <tr>
+                                        <th>Retailer</th>
+                                        <th>Crop</th>
+                                        <th>Qty</th>
+                                        <th>Status</th>
+                                        <th>Amount</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="interactive-row">
+                                        <td>FreshMart City</td>
+                                        <td>Tomatoes</td>
+                                        <td>50 kg</td>
+                                        <td><span class="status pending">Pending</span></td>
+                                        <td>₹12,450</td>
+                                    </tr>
+                                    <tr class="interactive-row">
+                                        <td>Green Grocery</td>
+                                        <td>Organic Wheat</td>
+                                        <td>200 kg</td>
+                                        <td><span class="status transit">In Transit</span></td>
+                                        <td>₹34,800</td>
+                                    </tr>
+                                    <tr class="interactive-row">
+                                        <td>Local Coop</td>
+                                        <td>Potatoes</td>
+                                        <td>100 kg</td>
+                                        <td><span class="status delivered">Delivered</span></td>
+                                        <td>₹7,200</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="right-col">
+                        <!-- Local Market Prices -->
+                        <div class="glass-card market-prices">
+                            <div class="card-header">
+                                <h3>Live Market Prices</h3>
+                                <span class="live-dot"></span>
+                            </div>
+                            <ul class="price-list">
+                                <li class="price-item">
+                                    <div class="crop-info">
+                                        <div class="crop-icon">🍅</div>
+                                        <div>
+                                            <h4>Tomatoes</h4>
+                                            <p>Local mandi</p>
+                                        </div>
+                                    </div>
+                                    <div class="price-data">
+                                        <h4>₹45.00/kg</h4>
+                                        <span class="trend up">↑ 2.50</span>
+                                    </div>
+                                </li>
+                                <li class="price-item">
+                                    <div class="crop-info">
+                                        <div class="crop-icon">🌾</div>
+                                        <div>
+                                            <h4>Wheat</h4>
+                                            <p>Regional Hub</p>
+                                        </div>
+                                    </div>
+                                    <div class="price-data">
+                                        <h4>₹28.50/kg</h4>
+                                        <span class="trend down">↓ 1.25</span>
+                                    </div>
+                                </li>
+                                <li class="price-item">
+                                    <div class="crop-info">
+                                        <div class="crop-icon">🥔</div>
+                                        <div>
+                                            <h4>Potatoes</h4>
+                                            <p>Local mandi</p>
+                                        </div>
+                                    </div>
+                                    <div class="price-data">
+                                        <h4>₹22.00/kg</h4>
+                                        <span class="trend up">↑ 0.75</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Logistics Status -->
+                        <div class="glass-card logistics-card">
+                            <div class="card-header">
+                                <h3>Active Delivery Route</h3>
+                            </div>
+                            <div class="route-map-mock">
+                                <div class="route-point start">Farm</div>
+                                <div class="route-line active"></div>
+                                <div class="route-truck" id="moving-truck">🚚</div>
+                                <div class="route-line"></div>
+                                <div class="route-point end">Retailer</div>
+                            </div>
+                            <p class="logistics-status">Truck DL-1A-4521 is 15 mins away from Green Grocery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Micro-interactions Script -->
+    <script src="app.js"></script>
+</body>
+</html>

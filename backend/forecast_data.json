@@ -1,0 +1,44 @@
+[
+    {
+        "day": "Mon",
+        "tomatoes": 44,
+        "wheat": 65,
+        "potatoes": 45
+    },
+    {
+        "day": "Tue",
+        "tomatoes": 55,
+        "wheat": 74,
+        "potatoes": 66
+    },
+    {
+        "day": "Wed",
+        "tomatoes": 86,
+        "wheat": 86,
+        "potatoes": 44
+    },
+    {
+        "day": "Thu",
+        "tomatoes": 59,
+        "wheat": 81,
+        "potatoes": 63
+    },
+    {
+        "day": "Fri",
+        "tomatoes": 64,
+        "wheat": 49,
+        "potatoes": 50
+    },
+    {
+        "day": "Sat",
+        "tomatoes": 43,
+        "wheat": 72,
+        "potatoes": 79
+    },
+    {
+        "day": "Sun",
+        "tomatoes": 33,
+        "wheat": 90,
+        "potatoes": 52
+    }
+]
